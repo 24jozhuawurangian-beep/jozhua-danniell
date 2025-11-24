@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic 8-Ball: Ask Your Future</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-magic"></i>
+            <span class="logo-text">Mystic Oracle</span>
+        </div>
+        <nav class="desktop-nav">
+            <ul>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <i class="fas fa-question-circle tooltip" data-tooltip="Need help?"></i>
+            <i class="fas fa-bars menu-toggle"></i>
+        </div>
+    </header>
+
+    <nav class="mobile-nav">
+        <ul>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Ask the <span class="highlight">Magic 8-Ball</span></h1>
+            <p>Unveil the secrets of tomorrow with a single question.</p>
+            <div class="input-container">
+                <input type="text" id="questionInput" placeholder="Type your question here..." maxlength="100">
+                <button id="askButton" class="cta-button">
+                    Ask! <i class="fas fa-hat-wizard"></i>
+                </button>
+            </div>
+            <p class="instruction-text">Simply type your question and click the Magic 8-Ball!</p>
+        </div>
+    </section>
+
+    <section id="magic-ball-section" class="magic-ball-section">
+        <div class="magic-8-ball-container">
+            <div id="magic8Ball" class="magic-8-ball">
+                <div class="window">
+                    <p id="answer" class="answer-text">8</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="info-section">
+        <h2>How to Consult the Oracle</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+                <i class="fas fa-keyboard"></i>
+                <h3>1. Ponder Your Query</h3>
+                <p>Type any yes-or-no question into the input field above. Focus your energy!</p>
+            </div>
+            <div class="step-card">
+                <i class="fas fa-hand-pointer"></i>
+                <h3>2. Click the Ball</h3>
+                <p>Once ready, click the majestic Magic 8-Ball to reveal its wisdom.</p>
+            </div>
+            <div class="step-card">
+                <i class="fas fa-scroll"></i>
+                <h3>3. Receive Your Fate</h3>
+                <p>A profound answer will emerge, guiding your path forward. Believe in the magic!</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Mystic Oracle. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+    <div class="mobile-try-button">
+        <a href="#hero">Try Now!</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
